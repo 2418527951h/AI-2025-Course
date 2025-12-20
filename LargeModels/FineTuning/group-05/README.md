@@ -1,4 +1,4 @@
-# 2025-AIhomework-group6
+# 2025-AIhomework-group5
 ## 大模型微调（数学任务优化）项目 README
 
 ### 项目概述
@@ -16,7 +16,7 @@
 + 硬件要求：8*80GB GPU
 ## 项目结构（基于仓库目录）
 ```
-2025-AIhomework-group6/
+2025-AIhomework-group5/
 ├── eval/               # 评估模块
 ├── grpo/               # GRPO算法
 ├── kto/                # KTO算法
@@ -42,6 +42,6 @@
 + 偏好对齐算法（GRPO/KTO/ORPO/RLOO）均能优化模型输出一致性，性能受训练参数、数据质量影响。
 + LoRA 低资源微调方案适配消费级 GPU，推理时无额外开销，便于落地使用。
 
-+ **github仓库链接**：https://github.com/2418527951h/2025-AIhomework-group6/tree/main
++ **github仓库链接**：[https://github.com/2418527951h/2025-AIhomework-group5](https://github.com/2418527951h/2025-AIhomework-group5)
 
 + **项目成员**：陈浩宇 黄钰 杨崇昊 杨军 董鹄铭 黄振庭 李一豪 王怡萱 陈嘉伟 倪云昊 
